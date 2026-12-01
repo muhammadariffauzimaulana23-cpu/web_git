@@ -7,3 +7,6 @@ Project ini digunakan untuk mempraktikkan Git Push, Pull, dan Merge.
 ## Percobaan Pull Request
 
 Ini adalah perubahan pada branch arif/fitur-baru.
+
+## Informasi Tambahan
+Perubahan ini dibuat langsung melalui GitHub.
